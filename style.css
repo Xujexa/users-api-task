@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.container {
+    width: 800px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.user {
+    background: white;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: left;
+}
